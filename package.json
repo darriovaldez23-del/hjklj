@@ -1,0 +1,17 @@
+{
+  "name": "gta-v-dmo-ticket-bot",
+  "version": "1.0.0",
+  "description": "Persistent Discord support ticket bot for a GTA V DMO car modding community",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "deploy-commands": "node src/deploy-commands.js"
+  },
+  "engines": { "node": ">=20.0.0" },
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.4.7",
+    "pg": "^8.13.1"
+  }
+}
